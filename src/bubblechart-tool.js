@@ -131,7 +131,7 @@ BubbleChartSVG.DEFAULT_UI = {
     "dialogs": {
       "popup": ["colors", "markercontrols", "moreoptions"],
       "sidebar": ["colors", "markercontrols", "size", "zoom"],
-      "moreoptions": ["opacity", "speed", "axes", "size", "colors", "label", "zoom", "technical", "repeat", "presentation", "about"]
+      "moreoptions": ["opacity", "speed", "axes", "size", "colors", "label", "zoom", "technical", "repeat", "presentation", "dataexport", "about"]
     },
     "markercontrols": {
       "disableSlice": true,
